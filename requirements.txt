@@ -1,0 +1,19 @@
+#Fetch the dataset
+ucimlrepo
+
+# Machine Learning & Preprocessing
+scikit-learn
+Spacy
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Deployment
+joblib
+
+# Web App
+streamlit
