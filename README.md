@@ -6,13 +6,21 @@ It also provides an **interactive Streamlit Web App** for real-time predictions 
 ---
 
 📌 Project Overview
+
 📊 Dataset: UCI Heart Disease Dataset
+
 🧼 Preprocessing: Handling missing values, encoding categorical features, scaling
+
 📉 Dimensionality Reduction: PCA for variance retention
+
 🧠 Feature Selection: RFE, Chi-Square, Random Forest importance
+
 🔍 Models Used: Logistic Regression, Decision Tree, Random Forest, SVM
+
 🧪 Evaluation: Accuracy, Precision, Recall, F1-Score, ROC-AUC
+
 🧬 Clustering: K-Means, Hierarchical for pattern discovery
+
 💾 Deployment: Final model saved using joblib
 
 ## 📂 Project Structure
