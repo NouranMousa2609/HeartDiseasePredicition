@@ -7,7 +7,7 @@ import seaborn as sns
 # ===========================
 # 1. Load trained model
 # ===========================
-model = joblib.load("models/best_logistic_regression.pkl")
+model = joblib.load(r"D:\HeartDiseasePredicition-1\models\best_logistic_regression.pkl")
 
 st.set_page_config(page_title="Heart Disease Prediction", layout="wide")
 st.title("❤️ Heart Disease Prediction App")
@@ -60,7 +60,7 @@ if submitted:
 st.subheader("📊 Explore Heart Disease Trends")
 
 try:
-    df = pd.read_csv("C:\HeartDiseasePredicition\Data\heart_disease_dataset.csv")  # ensure you have heart.csv in the same folder as this script
+    df = pd.read_csv(r"D:\HeartDiseasePredicition-1\Data\heart_disease_dataset.csv")  # ensure you have heart.csv in the same folder as this script
     col1, col2 = st.columns(2)
 
     with col1:
